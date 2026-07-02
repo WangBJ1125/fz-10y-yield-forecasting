@@ -1,0 +1,3 @@
+horizon,raw_rows,usable_rows_after_target,protocol_footprint,rolling_placements,validation_origins,test_origins,validation_origin_start,validation_origin_end,test_origin_start,test_origin_end
+6,149,143,84,60,12,12,2023-11-30,2024-10-31,2024-11-29,2025-10-31
+3,149,146,84,63,12,12,2024-02-29,2025-01-27,2025-02-28,2026-01-30

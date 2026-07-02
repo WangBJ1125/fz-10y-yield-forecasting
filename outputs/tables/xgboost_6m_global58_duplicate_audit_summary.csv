@@ -1,0 +1,16 @@
+check,value
+prediction_exact_equal,True
+prediction_allclose_zero_tol,True
+actual_allclose_1e_9bp,True
+error_allclose_1e_9bp,True
+max_abs_prediction_diff_bp,0.0
+max_abs_actual_diff_bp,9.947598300641403e-13
+max_abs_error_diff_bp,9.876544027065393e-13
+target_date_all_same_or_both_missing,False
+max_abs_pred_minus_train_mean_bp,6.844551858620207e-07
+allclose_1e_5bp,True
+new_feature_count,58
+exact_feature_overlap_count,1
+base_family_overlap_count,7
+new_xgb_nonzero_importance_features_6m,0
+target_date_metadata_issue_in_new_output,True

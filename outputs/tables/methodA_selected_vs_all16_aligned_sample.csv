@@ -1,0 +1,5 @@
+horizon,feature_set,aligned_rows,first_date,last_date,n_features
+3,all_16,132,2015-05-29,2026-04-30,16
+3,methodA_selected_8,132,2015-05-29,2026-04-30,8
+6,all_16,132,2015-05-29,2026-04-30,16
+6,methodA_selected_8,132,2015-05-29,2026-04-30,8

@@ -1,0 +1,5 @@
+feature_set,horizon,raw_rows,usable_rows_after_target,train_window,rolling_predictions,first_origin_date,last_origin_date,first_target_date,last_target_date
+full_factor,1,149,148,60,88,2018-12-29,2026-03-31,2019-01-31,2026-04-30
+selected58,1,149,148,60,88,2018-12-29,2026-03-31,2019-01-31,2026-04-30
+full_factor,6,149,143,60,83,2018-12-29,2025-10-31,2019-06-28,2026-04-30
+selected58,6,149,143,60,83,2018-12-29,2025-10-31,2019-06-28,2026-04-30

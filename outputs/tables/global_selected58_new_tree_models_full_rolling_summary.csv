@@ -1,0 +1,5 @@
+horizon,main_split,model,feature_set,n_features,n_obs,rmse_bp,mae_bp,bias_bp,p90_abs_error_bp,directional_accuracy,target_mode,evaluation_rule,protocol
+3,full_rolling,random_forest,global_selected_compact,58,86,17.536914512309124,13.075887102525183,1.0874604954638971,28.173919506076476,0.6976744186046512,change,full_rolling_origin,rolling60_full_history
+3,full_rolling,lightgbm,global_selected_compact,58,86,19.756719877306097,15.093317828134396,1.156589077628467,31.742250097073516,0.5465116279069767,change,full_rolling_origin,rolling60_full_history
+6,full_rolling,random_forest,global_selected_compact,58,83,20.49706092631557,15.897690487206283,2.025553083748263,31.286369861817754,0.7349397590361446,change,full_rolling_origin,rolling60_full_history
+6,full_rolling,lightgbm,global_selected_compact,58,83,25.766834013766815,20.576746969662015,3.023791055218548,40.3423332961544,0.5903614457831325,change,full_rolling_origin,rolling60_full_history

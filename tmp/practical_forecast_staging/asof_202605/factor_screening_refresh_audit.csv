@@ -1,0 +1,2 @@
+horizon,factor_file,screening_aligned_rows,screening_target_rows,full_factor_rows_written,full_factor_first_date,full_factor_last_date,n_candidate_features,n_selected_features,first_origin_date,last_origin_date,first_target_date,last_target_date
+2,/Users/malik/Projects/SelfLearning/yield_forecast_10y/tmp/practical_forecast_staging/asof_202605/latest/FACTOR_2.csv,157,155,157,2013-05-31,2026-05-31,462,177,2013-05-31,2026-03-31,2013-07-31,2026-05-29

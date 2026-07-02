@@ -1,0 +1,3 @@
+horizon,raw_rows,usable_rows_after_target,train_window,full_rolling_predictions,first_origin_date,last_origin_date,first_target_date,last_target_date,supplementary_validation_predictions,supplementary_test_predictions
+6,149,143,60,83,2018-12-29,2025-10-31,2019-06-28,2026-04-30,12,12
+3,149,146,60,86,2018-12-29,2026-01-30,2019-03-29,2026-04-30,12,12

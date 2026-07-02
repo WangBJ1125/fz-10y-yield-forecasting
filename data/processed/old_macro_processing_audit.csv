@@ -1,0 +1,3 @@
+stage,source_file,source_chain,first_date,last_date,n_rows,n_features,missing_cells,requested_end_month,frequency,unique_month_count,duplicate_month_count,is_one_row_per_month,is_contiguous_monthly,month_step_min,month_step_max,month_step_unique_values,date_day_values,output_file,preserve_existing_history,existing_last_date_before_refresh,appended_rows
+computed_old_macro_panel,data/MACRO_MONTH.xlsx,data/MACRO_MONTH.xlsx -> data/processed/MACRO_FACTOR_1.csv,2015-05-31,2026-06-30,134,16,0,,monthly,134,0,True,True,1,1,1,"28,29,30,31",,,,
+written_old_macro_panel,data/MACRO_MONTH.xlsx,data/MACRO_MONTH.xlsx -> data/processed/MACRO_FACTOR_1.csv,2015-05-31,2026-06-30,134,16,0,,monthly,134,0,True,True,1,1,1,"28,29,30,31",data/processed/MACRO_FACTOR_1.csv,True,2026-06-30,0.0

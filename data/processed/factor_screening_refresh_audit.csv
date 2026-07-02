@@ -1,0 +1,6 @@
+horizon,factor_file,screening_aligned_rows,screening_target_rows,full_factor_rows_written,full_factor_first_date,full_factor_last_date,n_candidate_features,n_selected_features,first_origin_date,last_origin_date,first_target_date,last_target_date
+1,data/processed/FACTOR_1.CSV,156,155,158,2013-05-31,2026-06-30,462,177,2013-05-31,2026-03-31,2013-06-28,2026-04-30
+3,data/processed/FACTOR_3.CSV,156,153,158,2013-05-31,2026-06-30,462,179,2013-05-31,2026-01-30,2013-08-30,2026-04-30
+6,data/processed/FACTOR_6.CSV,156,150,158,2013-05-31,2026-06-30,462,178,2013-05-31,2025-10-31,2013-11-29,2026-04-30
+9,data/processed/FACTOR_9.CSV,156,147,158,2013-05-31,2026-06-30,462,178,2013-05-31,2025-07-31,2014-02-28,2026-04-30
+12,data/processed/FACTOR_12.CSV,156,144,158,2013-05-31,2026-06-30,462,177,2013-05-31,2025-04-30,2014-05-30,2026-04-30

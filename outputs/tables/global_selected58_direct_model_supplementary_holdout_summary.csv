@@ -1,0 +1,13 @@
+horizon,supplementary_split,model,feature_set,n_features,n_obs,rmse_bp,mae_bp,bias_bp,p90_abs_error_bp,directional_accuracy,target_mode,evaluation_rule,protocol
+3,supplementary_test,xgboost,global_selected_compact,58,12,12.798412913669448,9.703541733807098,-7.633125099398509,21.983949836369604,0.5,change,full_rolling_origin,rolling60_full_history
+3,supplementary_test,ridge,global_selected_compact,58,12,15.119509037444837,13.32609513388161,-5.035492813608424,21.59410005311137,0.5,change,full_rolling_origin,rolling60_full_history
+3,supplementary_test,elastic_net,global_selected_compact,58,12,15.281387671586693,10.69561458376853,-8.806818881463842,27.865098078705515,0.5,change,full_rolling_origin,rolling60_full_history
+3,supplementary_validation,xgboost,global_selected_compact,58,12,20.467262937310537,14.229930501691578,9.405763862384232,39.873583301178215,0.9166666666666666,change,full_rolling_origin,rolling60_full_history
+3,supplementary_validation,ridge,global_selected_compact,58,12,22.433940724616317,17.611099070585386,3.8872850775748375,38.62603273753529,0.9166666666666666,change,full_rolling_origin,rolling60_full_history
+3,supplementary_validation,elastic_net,global_selected_compact,58,12,22.837799492340153,16.89008493720353,6.982361355243477,43.049769320335734,0.9166666666666666,change,full_rolling_origin,rolling60_full_history
+6,supplementary_test,xgboost,global_selected_compact,58,12,20.915922289901694,18.98102778733406,-14.999916770824626,29.495933923416636,0.4166666666666667,change,full_rolling_origin,rolling60_full_history
+6,supplementary_test,ridge,global_selected_compact,58,12,22.831984339478755,18.861248048292932,-16.21735061117254,35.79196472773014,0.5833333333333334,change,full_rolling_origin,rolling60_full_history
+6,supplementary_test,elastic_net,global_selected_compact,58,12,23.347495728018025,21.139377251339933,-19.455038665153364,32.60006233341947,0.4166666666666667,change,full_rolling_origin,rolling60_full_history
+6,supplementary_validation,elastic_net,global_selected_compact,58,12,19.547827959887744,15.029596900576442,15.029596900576442,31.86787048407623,1.0,change,full_rolling_origin,rolling60_full_history
+6,supplementary_validation,ridge,global_selected_compact,58,12,22.83054577628475,17.5510877535616,13.023521494666484,29.020077061898668,0.8333333333333334,change,full_rolling_origin,rolling60_full_history
+6,supplementary_validation,xgboost,global_selected_compact,58,12,27.439512181302728,24.042513907150962,24.042513907150962,40.80645034661134,1.0,change,full_rolling_origin,rolling60_full_history

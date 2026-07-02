@@ -1,0 +1,7 @@
+horizon,main_split,model,feature_set,n_features,n_obs,rmse_bp,mae_bp,bias_bp,p90_abs_error_bp,directional_accuracy,target_mode,evaluation_rule,protocol
+3,full_rolling,elastic_net,global_selected_compact,58,86,18.32880528333106,13.55265043720312,1.2345495458263613,29.550290633883826,0.686046511627907,change,full_rolling_origin,rolling60_full_history
+3,full_rolling,xgboost,global_selected_compact,58,86,19.756719876827862,15.093317825434111,1.1565890776989711,31.742250194465242,0.5465116279069767,change,full_rolling_origin,rolling60_full_history
+3,full_rolling,ridge,global_selected_compact,58,86,26.51880376478221,17.398697661273545,3.4590380400238443,33.710152535549774,0.6395348837209303,change,full_rolling_origin,rolling60_full_history
+6,full_rolling,elastic_net,global_selected_compact,58,83,20.40574854666213,16.2429142273085,-1.8665354331750084,32.03499305745816,0.7590361445783133,change,full_rolling_origin,rolling60_full_history
+6,full_rolling,xgboost,global_selected_compact,58,83,25.766834000354095,20.576746946007844,3.0237910903272343,40.34233326947589,0.5903614457831325,change,full_rolling_origin,rolling60_full_history
+6,full_rolling,ridge,global_selected_compact,58,83,37.6173295842611,21.31524182651889,4.4095381355085435,37.78470848706278,0.7469879518072289,change,full_rolling_origin,rolling60_full_history

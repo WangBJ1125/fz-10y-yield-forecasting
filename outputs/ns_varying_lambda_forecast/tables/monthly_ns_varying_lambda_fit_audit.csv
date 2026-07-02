@@ -1,0 +1,3 @@
+source_file,tenor_columns,maturities_months,first_representative_date,last_representative_date,first_month,last_month,n_monthly_curves,representative_date_rule,requested_end_month,n_state_rows,lambda_min,lambda_max,median_fit_rmse_bp,max_fit_rmse_bp,lambda_bounds
+/Users/malik/Projects/SelfLearning/yield_forecast_10y_fz/data/close_data.xlsx,"YTM6,YTM12,YTM36,YTM60,YTM84,YTM120,YTM360","6,12,36,60,84,120,360",2008-07-31,2026-06-30,2008-07,2026-06,216.0,actual_last_row_with_all_requested_tenors_by_month,,,,,,,
+/Users/malik/Projects/SelfLearning/yield_forecast_10y_fz/data/close_data.xlsx,,,2008-07-31,2026-06-30,,,,,,216.0,0.0010000065078180158,0.49999998664923967,4.050590906987882,19.769254419926163,"(0.001, 0.5)"

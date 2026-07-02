@@ -1,0 +1,3 @@
+stage,source_file,first_date,last_date,n_rows,n_features,missing_cells,requested_end_month,output_file,preserve_existing_history,existing_last_date_before_refresh,appended_rows
+computed_old_macro_panel,/Users/malik/Projects/SelfLearning/yield_forecast_10y/data/MACRO_MONTH.xlsx,2015-05-31,2026-05-31,133,16,0,2026-05,,,,
+written_old_macro_panel,/Users/malik/Projects/SelfLearning/yield_forecast_10y/data/MACRO_MONTH.xlsx,2015-05-31,2026-05-31,133,16,0,2026-05,/Users/malik/Projects/SelfLearning/yield_forecast_10y/tmp/practical_forecast_staging/asof_202605/MACRO_FACTOR_1.csv,False,,133.0

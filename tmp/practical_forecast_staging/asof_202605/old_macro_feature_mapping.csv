@@ -1,0 +1,17 @@
+feature,formula,source_columns
+Feature_1,PMI 12M difference,月频宏观:M0017126
+Feature_2,Core CPI 12M difference,月频宏观:M0085932
+Feature_3,PPI 3M average,月频宏观:M0001227
+Feature_4,DR007 minus GC007/OMO proxy,"日频数据:M0041653,M0041371"
+Feature_5,Social financing stock YoY minus M2 YoY,"月频宏观:M5525763,M0001385"
+Feature_6,FR007 minus DR007,"日频数据:M0048486,M0041653"
+Feature_7,MLF net injection 3M rolling sum,"月频宏观:A0431053,F0514955"
+Feature_8,Repo / bond custody ratio deviation from 12M mean,日频数据:M0041739; 月频宏观:M5639029
+Feature_9,Corporate bond minus policy-bank bond spread deviation from 12M mean,"日频数据:M1003840,M1005175"
+Feature_10,Dividend yield minus CGB 10Y deviation from 12M mean,股息率:881001.WI; 日频数据:M0048271
+Feature_11,"US 10Y minus China 10Y, 3M rolling sum","日频数据:M1001791,M0048271"
+Feature_12,Export YoY 6M average,月频宏观:M0000607
+Feature_13,Real-estate investment YoY 3M average,月频宏观:S0029657
+Feature_14,New starts area minus sales area,"月频宏观:S0073293,S0073300"
+Feature_15,M1 YoY minus M2 YoY,"月频宏观:M0001383,M0001385"
+Feature_16,PMI production minus PMI new orders,"月频宏观:M0017127,M0017128"

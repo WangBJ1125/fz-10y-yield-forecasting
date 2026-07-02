@@ -1,0 +1,10 @@
+metric,value
+target_base_rows,214
+target_base_first_representative_date,2008-07-31
+target_base_last_representative_date,2026-04-30
+date_equals_representative_date,True
+non_calendar_month_end_rows,66
+forward_target_rows,214
+forward_target_horizons,"1M,3M,6M,12M"
+macro_exact_date_overlap_rows,91
+macro_month_key_overlap_rows,132
